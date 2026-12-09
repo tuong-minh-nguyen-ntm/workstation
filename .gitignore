@@ -1,0 +1,16 @@
+# macOS / Xcode
+.DS_Store
+*.xcuserdata
+xcuserdata/
+project.xcworkspace/xcuserdata/
+DerivedData/
+build/
+*.ipa
+*.dSYM.zip
+*.dSYM
+*.moved-aside
+
+# Secrets / Local Config
+.env
+*.p12
+*.mobileprovision
